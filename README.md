@@ -1,4 +1,4 @@
-# 📊 Projeto: Enquete Rápida (Full-Stack)
+# 📊 Projeto: Enquete Rápida
 
  
 
